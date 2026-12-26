@@ -14,7 +14,7 @@ This is a curated collection of Gemini-2.5-Flash-Image (also known as Nano Banan
 
 Cases mainly come from Twitter/X 🐦 and various AI communities 🎬. May these cases inspire you 💡 and accelerate your creativity 🚀.
 
-<strong>→ Smash that ⭐ if you like it!</strong>
+  <strong>→ Smash that ⭐ if you like it!</strong>
 
 ## Sponsors
 
